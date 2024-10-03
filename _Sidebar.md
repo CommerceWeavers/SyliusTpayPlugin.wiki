@@ -1,1 +1,3 @@
-test
+# Getting started
+
+* (installation.md)[test]
