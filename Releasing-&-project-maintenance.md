@@ -1,0 +1,2 @@
+1. Everytime version of tpay lib is changed, the version of metadata has to be changed as well in [src/Payum/Factory/TpayGatewayFactory.php](https://github.com/CommerceWeavers/SyliusTpayPlugin/blob/main/src/Payum/Factory/TpayGatewayFactory.php)
+2. Everytime new version is tagged it has to be changed in [src/CommerceWeaversSyliusTpayPlugin.php](https://github.com/CommerceWeavers/SyliusTpayPlugin/blob/main/src/CommerceWeaversSyliusTpayPlugin.php)
